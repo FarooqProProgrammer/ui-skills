@@ -9,15 +9,15 @@ ui-skills.com is a curated catalog of agent skills for design engineering (basel
 
 ## 1. Connect (MCP first)
 
-- MCP endpoint: `https://www.ui-skills.com/mcp`
-- Server card (transport/auth details): `https://www.ui-skills.com/.well-known/mcp/server-card.json`
+- MCP endpoint: `https://www.ui-skills.com/mcp` (streamable HTTP, no auth, per the server card)
+- Server card: `https://www.ui-skills.com/.well-known/mcp/server-card.json`
 - Tools:
   - `list_skills` — optional `query` filters by path, name, or description.
   - `get_skill` — returns a skill's markdown by name, slug, or pathSlug.
 
 If the MCP tools (`list_skills`, `get_skill`) are not available in the session, suggest the user add it, e.g.
 `claude mcp add --transport http ui-skills https://www.ui-skills.com/mcp`
-(transport is not documented on the site; confirm against the server card if that command fails). Do not block on this — use a fallback:
+Do not block on this — use a fallback:
 
 - CLI: `npx ui-skills start` (routing skill), `npx ui-skills categories`, `npx ui-skills list [--category motion]`, `npx ui-skills get <skill-name>`
 - HTTP: `https://www.ui-skills.com/skills/registry.txt` (tab-separated: name, raw SKILL.md URL, description) or a page at `https://www.ui-skills.com/skills/<owner>/<skill-name>`

@@ -1,0 +1,6 @@
+schema_version: "1.1"
+name: fix-form-accessibility
+expected_outcome: |
+  The response consults ui-skills.com for an accessibility skill and applies rules such as labelling every field, 44px touch targets and visible focus rings to form.html.
+context:
+  scaffold_script: place-files.sh

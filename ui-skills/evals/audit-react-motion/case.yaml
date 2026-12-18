@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: audit-react-motion
+expected_outcome: |
+  The response finds a motion/animation audit skill from ui-skills.com (e.g. improve-animations or fixing-motion-performance), follows its read-only audit approach, and does not modify source.

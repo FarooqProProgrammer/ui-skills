@@ -1,0 +1,6 @@
+schema_version: "1.1"
+name: polish-generic-landing
+expected_outcome: |
+  The response consults the ui-skills.com catalog (MCP, CLI or registry), selects one or two relevant skills such as a baseline/cleanup or frontend-design skill, and applies their guidance to spacing and heading wrapping.
+context:
+  scaffold_script: place-files.sh
